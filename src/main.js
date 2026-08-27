@@ -17,14 +17,14 @@ async function processAndRenderCard() {
     let userTypedData = inputTextArea.value;
     const imageUrl = inputImageUrl ? inputImageUrl.value.trim() : "";
 
-    // 1. FIX: Use the exact 'Art URL:' syntax string recognized by mtg-crucible
+    //Using the exact 'Art URL:' syntax string recognized by mtg-crucible
     if (imageUrl) {
       userTypedData += `\nArt URL: ${imageUrl}`;
     }
 
     console.log("Compiling custom payload text layout...");
 
-    // 2. FIX: Pass the 'allowUnsafeArtUrls: true' flag to permit external fetching in-browser
+    // Pass the 'allowUnsafeArtUrls: true' flag to permit external fetching in-browser
     const result = await renderCard(userTypedData, {
       allowUnsafeArtUrls: true,
     });
@@ -33,7 +33,7 @@ async function processAndRenderCard() {
     const cardBlob = new Blob([result.frontFace], { type: "image/png" });
     const cardObjectURL = URL.createObjectURL(cardBlob);
 
-    // Mount the brand new graphical card image into the preview portal
+    // Mount the brand new  card image into view
     const imgElement = document.createElement("img");
     imgElement.src = cardObjectURL;
     imgElement.alt = "Dynamically Rendered Custom MTG Card";
