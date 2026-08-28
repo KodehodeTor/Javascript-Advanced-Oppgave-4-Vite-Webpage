@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Interactive MTG Card Builder</title>
+    <script type="module" crossorigin src="/Javascript-Advanced-Oppgave-4-Vite-Webpage/assets/index-DrO1Ylc8.js"></script>
+    <link rel="stylesheet" crossorigin href="/Javascript-Advanced-Oppgave-4-Vite-Webpage/assets/index-BEdeARTR.css">
+  </head>
+  <body>
+    <h1>
+      MTG Card Customizer
+      <img id="cards-svg" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='512'%20height='512'%20viewBox='0%200%2024%2024'%3e%3cpath%20fill='%23000000'%20d='M11.19%202.25c-.26%200-.52.06-.77.15L3.06%205.45a1.994%201.994%200%200%200-1.09%202.6L6.93%2020a2%202%200%200%200%201.81%201.25c.26%200%20.53-.03.79-.15l7.37-3.05a2.02%202.02%200%200%200%201.23-1.8c.01-.25-.04-.54-.13-.8L13%203.5a1.954%201.954%200%200%200-1.81-1.25m3.48%200l3.45%208.35V4.25a2%202%200%200%200-2-2m4.01%201.54v9.03l2.43-5.86a1.99%201.99%200%200%200-1.09-2.6m-10.28-.14l4.98%2012.02l-7.39%203.06L3.8%207.29'/%3e%3c/svg%3e" alt="" />
+    </h1>
+
+    <div class="input-group" style="margin-bottom: 15px">
+      <label
+        for="card-image-url"
+        style="display: block; font-weight: bold; margin-bottom: 5px"
+      >
+        Artwork Image URL (Optional):
+      </label>
+      <input
+        type="url"
+        id="card-image-url"
+        placeholder="https://example.com"
+        style="
+          width: 100%;
+          padding: 8px;
+          border-radius: 4px;
+          border: 1px solid #ccc;
+          box-sizing: border-box;
+        "
+      />
+    </div>
+
+    <div class="app-layout">
+      <!-- Editor Panel -->
+      <div class="editor">
+        <h3>Edit Card Text Below:</h3>
+        <textarea id="card-input-text">
+Black Lotus {0}
+Artifact
+{T}, Sacrifice Black Lotus: Add three mana of any one color.
+Flavor Text: "The lotus blooms, an ephemeral beauty harboring infinite power."
+Rarity: Mythic Rare</textarea
+        >
+        <button id="generate-btn">Generate Custom Card</button>
+      </div>
+
+      <!--  Visual Output Display -->
+      <div id="card-container">Click button to generate...</div>
+    </div>
+
+  </body>
+</html>
